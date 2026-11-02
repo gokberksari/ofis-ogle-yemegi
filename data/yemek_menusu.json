@@ -1,60 +1,6 @@
 {
-  "2026-10-01": {
-    "tarih": "01.10.2026 Perşembe",
-    "gun": "Perşembe",
-    "corbalar": [],
-    "ana_yemekler": [
-      "Z.Y. KURU FASULYE"
-    ],
-    "yan_yemekler": [
-      "TER. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "YOĞURT"
-    ],
-    "tatlilar": [
-      "KEKLİ SUPANGLE"
-    ],
-    "kalori": "1470 kcal"
-  },
-  "2026-10-02": {
-    "tarih": "02.10.2026 Cuma",
-    "gun": "Cuma",
-    "corbalar": [
-      "MERCİMEK ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "BALIK TAVA"
-    ],
-    "yan_yemekler": [],
-    "salatalar": [
-      "YEŞİL SALATA"
-    ],
-    "tatlilar": [
-      "TAHİN HELVA"
-    ],
-    "kalori": "1400 kcal"
-  },
-  "2026-10-03": {
-    "tarih": "03.10.2026 Cumartesi",
-    "gun": "Cumartesi",
-    "corbalar": [
-      "ŞAFAK ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "GAR. KAR. PİZZA"
-    ],
-    "yan_yemekler": [
-      "PATATES TAVA"
-    ],
-    "salatalar": [
-      "AYRAN"
-    ],
-    "tatlilar": [],
-    "kalori": "1360 kcal"
-  },
-  "2026-10-04": {
-    "tarih": "04.10.2026 Pazar",
+  "2026-11-01": {
+    "tarih": "01.11.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [
       "KR. DOMATES ÇORBA"
@@ -67,216 +13,19 @@
       "ŞAKŞUKA"
     ],
     "tatlilar": [
-      "KAZANDİBİ"
+      "SUPANGLE"
     ],
     "kalori": "1350 kcal"
   },
-  "2026-10-05": {
-    "tarih": "05.10.2026 Pazartesi",
+  "2026-11-02": {
+    "tarih": "02.11.2026 Pazartesi",
     "gun": "Pazartesi",
-    "corbalar": [
-      "EZOGELİN ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "P. ÜSTÜ ET DÖNER"
-    ],
-    "yan_yemekler": [],
-    "salatalar": [
-      "MEVSİM SALATA",
-      "AYRAN"
-    ],
-    "tatlilar": [],
-    "kalori": "1350 kcal"
-  },
-  "2026-10-06": {
-    "tarih": "06.10.2026 Salı",
-    "gun": "Salı",
     "corbalar": [],
     "ana_yemekler": [
-      "PATLICAN MUSAKKA"
-    ],
-    "yan_yemekler": [
-      "PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "KURU CACIK"
-    ],
-    "tatlilar": [
-      "SARAY BURMA"
-    ],
-    "kalori": "1550 kcal"
-  },
-  "2026-10-07": {
-    "tarih": "07.10.2026 Çarşamba",
-    "gun": "Çarşamba",
-    "corbalar": [
-      "YAYLA ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "FIR. GAR. PİLİÇ BAGET"
-    ],
-    "yan_yemekler": [
-      "FES. SOS. MAKARNA"
-    ],
-    "salatalar": [
-      "YOĞ. PATLICAN"
-    ],
-    "tatlilar": [],
-    "kalori": "1370 kcal"
-  },
-  "2026-10-08": {
-    "tarih": "08.10.2026 Perşembe",
-    "gun": "Perşembe",
-    "corbalar": [],
-    "ana_yemekler": [
-      "Z.Y. NOHUT"
+      "ETLİ NOHUT"
     ],
     "yan_yemekler": [
       "ŞEH. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "YOĞURT"
-    ],
-    "tatlilar": [
-      "MEYVE"
-    ],
-    "kalori": "1250 kcal"
-  },
-  "2026-10-09": {
-    "tarih": "09.10.2026 Cuma",
-    "gun": "Cuma",
-    "corbalar": [
-      "KR. DOMATES ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "ETLİ MANTI"
-    ],
-    "yan_yemekler": [],
-    "salatalar": [
-      "BÖRÜLCE PİYAZI"
-    ],
-    "tatlilar": [
-      "MUZLU MAGNOLYA"
-    ],
-    "kalori": "1350 kcal"
-  },
-  "2026-10-10": {
-    "tarih": "10.10.2026 Cumartesi",
-    "gun": "Cumartesi",
-    "corbalar": [
-      "TARHANA ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "ETLİ MEVSİM TÜRLÜ"
-    ],
-    "yan_yemekler": [
-      "BULGUR PİLAVI"
-    ],
-    "salatalar": [
-      "YOĞURT"
-    ],
-    "tatlilar": [],
-    "kalori": "1280 kcal"
-  },
-  "2026-10-11": {
-    "tarih": "11.10.2026 Pazar",
-    "gun": "Pazar",
-    "corbalar": [
-      "ŞAFAK ÇORBA"
-    ],
-    "ana_yemekler": [
-      "FIR. KÖFTE PATATES"
-    ],
-    "yan_yemekler": [
-      "NAP. SOS. MAKARNA"
-    ],
-    "salatalar": [
-      "KURU CACIK"
-    ],
-    "tatlilar": [],
-    "kalori": "1390 kcal"
-  },
-  "2026-10-12": {
-    "tarih": "12.10.2026 Pazartesi",
-    "gun": "Pazartesi",
-    "corbalar": [],
-    "ana_yemekler": [
-      "Z.Y. TAZE FASULYE"
-    ],
-    "yan_yemekler": [
-      "TER. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "YOĞURT"
-    ],
-    "tatlilar": [
-      "CEV. BAKLAVA"
-    ],
-    "kalori": "1310 kcal"
-  },
-  "2026-10-13": {
-    "tarih": "13.10.2026 Salı",
-    "gun": "Salı",
-    "corbalar": [
-      "YOĞURT ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "PATLICAN KEBABI"
-    ],
-    "yan_yemekler": [
-      "KEKLİK PİLAVI"
-    ],
-    "salatalar": [],
-    "tatlilar": [
-      "MEYVE"
-    ],
-    "kalori": "1380 kcal"
-  },
-  "2026-10-14": {
-    "tarih": "14.10.2026 Çarşamba",
-    "gun": "Çarşamba",
-    "corbalar": [
-      "EZOGELİN ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "SEBZELİ KÖFTE"
-    ],
-    "yan_yemekler": [
-      "TER. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "MEVSİM SALATA"
-    ],
-    "tatlilar": [],
-    "kalori": "1390 kcal"
-  },
-  "2026-10-15": {
-    "tarih": "15.10.2026 Perşembe",
-    "gun": "Perşembe",
-    "corbalar": [
-      "MERCİMEK ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "FIR. GAR. PİLİÇ BAGET"
-    ],
-    "yan_yemekler": [
-      "FES. SOS. MAKARNA"
-    ],
-    "salatalar": [],
-    "tatlilar": [
-      "SÜTLAÇ"
-    ],
-    "kalori": "1490 kcal"
-  },
-  "2026-10-16": {
-    "tarih": "16.10.2026 Cuma",
-    "gun": "Cuma",
-    "corbalar": [],
-    "ana_yemekler": [
-      "Z.Y. KURU FASULYE"
-    ],
-    "yan_yemekler": [
-      "KÖYLÜ PİLAVI"
     ],
     "salatalar": [
       "YOĞURT",
@@ -285,17 +34,88 @@
     "tatlilar": [],
     "kalori": "1250 kcal"
   },
-  "2026-10-17": {
-    "tarih": "17.10.2026 Cumartesi",
+  "2026-11-03": {
+    "tarih": "03.11.2026 Salı",
+    "gun": "Salı",
+    "corbalar": [
+      "MERCİMEK ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "İZMİR KÖFTE"
+    ],
+    "yan_yemekler": [
+      "FES. SOS. MAKARNA"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "KAZANDİBİ"
+    ],
+    "kalori": "1550 kcal"
+  },
+  "2026-11-04": {
+    "tarih": "04.11.2026 Çarşamba",
+    "gun": "Çarşamba",
+    "corbalar": [
+      "KR.SEBZE ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "FIR. GAR. SPECİAL BUT"
+    ],
+    "yan_yemekler": [],
+    "salatalar": [
+      "KISIR",
+      "AYRAN"
+    ],
+    "tatlilar": [],
+    "kalori": "1370 kcal"
+  },
+  "2026-11-05": {
+    "tarih": "05.11.2026 Perşembe",
+    "gun": "Perşembe",
+    "corbalar": [
+      "EZOGELİN ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "KIR KEBABI"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [],
+    "kalori": "1390 kcal"
+  },
+  "2026-11-06": {
+    "tarih": "06.11.2026 Cuma",
+    "gun": "Cuma",
+    "corbalar": [
+      "MAHLUTA ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "YOĞ. ISPANAK"
+    ],
+    "yan_yemekler": [
+      "PATATESLİ BÖREK"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "ŞAMBALİ"
+    ],
+    "kalori": "1360 kcal"
+  },
+  "2026-11-07": {
+    "tarih": "07.11.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
-      "TARHANA ÇORBASI"
+      "KR. DOMATES ÇORBASI"
     ],
     "ana_yemekler": [
       "GAR. KAR. PİZZA"
     ],
     "yan_yemekler": [
-      "BONFRİT"
+      "TAVA PATATES"
     ],
     "salatalar": [
       "AYRAN"
@@ -303,8 +123,8 @@
     "tatlilar": [],
     "kalori": "1358 kcal"
   },
-  "2026-10-18": {
-    "tarih": "18.10.2026 Pazar",
+  "2026-11-08": {
+    "tarih": "08.11.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [
       "KR. MANTAR ÇORBA"
@@ -321,14 +141,264 @@
     "tatlilar": [],
     "kalori": "1290 kcal"
   },
-  "2026-10-19": {
-    "tarih": "19.10.2026 Pazartesi",
+  "2026-11-09": {
+    "tarih": "09.11.2026 Pazartesi",
     "gun": "Pazartesi",
+    "corbalar": [
+      "EZOGELİN ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "P.ÜSTÜ ET DÖNER"
+    ],
+    "yan_yemekler": [],
+    "salatalar": [
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "tatlilar": [],
+    "kalori": "1350 kcal"
+  },
+  "2026-11-10": {
+    "tarih": "10.11.2026 Salı",
+    "gun": "Salı",
+    "corbalar": [],
+    "ana_yemekler": [
+      "PATLICAN MUSAKKA"
+    ],
+    "yan_yemekler": [
+      "BULGUR PİLAVI"
+    ],
+    "salatalar": [
+      "KURU CACIK"
+    ],
+    "tatlilar": [
+      "SARAY BURMA"
+    ],
+    "kalori": "1380 kcal"
+  },
+  "2026-11-11": {
+    "tarih": "11.11.2026 Çarşamba",
+    "gun": "Çarşamba",
+    "corbalar": [
+      "YAYLA ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "FIR. GAR. PİLİÇ BAGET"
+    ],
+    "yan_yemekler": [
+      "NAP. SOS. MAKARNA"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "PEMBE SULTAN"
+    ],
+    "kalori": "1490 kcal"
+  },
+  "2026-11-12": {
+    "tarih": "12.11.2026 Perşembe",
+    "gun": "Perşembe",
+    "corbalar": [],
+    "ana_yemekler": [
+      "Z.Y. KURU FASULYE"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [
+      "MEYVE"
+    ],
+    "kalori": "1250 kcal"
+  },
+  "2026-11-13": {
+    "tarih": "13.11.2026 Cuma",
+    "gun": "Cuma",
+    "corbalar": [
+      "KR. DOMATES ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "ETLİ MANTI"
+    ],
+    "yan_yemekler": [],
+    "salatalar": [
+      "BÖRÜLCE PİYAZI"
+    ],
+    "tatlilar": [
+      "MAGNOLYA"
+    ],
+    "kalori": "1350 kcal"
+  },
+  "2026-11-14": {
+    "tarih": "14.11.2026 Cumartesi",
+    "gun": "Cumartesi",
+    "corbalar": [
+      "TARHANA ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "ETLİ MEVSİM TÜRLÜ"
+    ],
+    "yan_yemekler": [
+      "BULGUR PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [],
+    "kalori": "1280 kcal"
+  },
+  "2026-11-15": {
+    "tarih": "15.11.2026 Pazar",
+    "gun": "Pazar",
+    "corbalar": [
+      "ŞAFAK ÇORBA"
+    ],
+    "ana_yemekler": [
+      "FIR. KÖFTE PATATES"
+    ],
+    "yan_yemekler": [
+      "NAP. SOS. MAKARNA"
+    ],
+    "salatalar": [
+      "KURU CACIK"
+    ],
+    "tatlilar": [],
+    "kalori": "1390 kcal"
+  },
+  "2026-11-16": {
+    "tarih": "16.11.2026 Pazartesi",
+    "gun": "Pazartesi",
+    "corbalar": [],
+    "ana_yemekler": [
+      "Z.Y. TAZE FASULYE"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [
+      "CEV. BAKLAVA"
+    ],
+    "kalori": "1350 kcal"
+  },
+  "2026-11-17": {
+    "tarih": "17.11.2026 Salı",
+    "gun": "Salı",
+    "corbalar": [
+      "YOĞURT ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "PÜR. TAS KEBABI"
+    ],
+    "yan_yemekler": [
+      "KEKLİK PİLAVI"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "MEYVE"
+    ],
+    "kalori": "1420 kcal"
+  },
+  "2026-11-18": {
+    "tarih": "18.11.2026 Çarşamba",
+    "gun": "Çarşamba",
+    "corbalar": [
+      "EZOGELİN ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "SEBZELİ KÖFTE"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [
+      "KIŞ SALATASI"
+    ],
+    "tatlilar": [],
+    "kalori": "1390 kcal"
+  },
+  "2026-11-19": {
+    "tarih": "19.11.2026 Perşembe",
+    "gun": "Perşembe",
     "corbalar": [
       "MERCİMEK ÇORBASI"
     ],
     "ana_yemekler": [
-      "P.ÜSTÜ ET DÖNER"
+      "GAR. ÇITIR PİLİÇ"
+    ],
+    "yan_yemekler": [
+      "FES. SOS. MAKARNA"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "SUPANGLE"
+    ],
+    "kalori": "1490 kcal"
+  },
+  "2026-11-20": {
+    "tarih": "20.11.2026 Cuma",
+    "gun": "Cuma",
+    "corbalar": [],
+    "ana_yemekler": [
+      "Z.Y. NOHUT"
+    ],
+    "yan_yemekler": [
+      "KÖYLÜ PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "tatlilar": [],
+    "kalori": "1250 kcal"
+  },
+  "2026-11-21": {
+    "tarih": "21.11.2026 Cumartesi",
+    "gun": "Cumartesi",
+    "corbalar": [
+      "TARHANA ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "GAR. KAR. PİZZA"
+    ],
+    "yan_yemekler": [
+      "BONFRİT"
+    ],
+    "salatalar": [
+      "AYRAN"
+    ],
+    "tatlilar": [],
+    "kalori": "1358 kcal"
+  },
+  "2026-11-22": {
+    "tarih": "22.11.2026 Pazar",
+    "gun": "Pazar",
+    "corbalar": [
+      "KR. SEBZE ÇORBA"
+    ],
+    "ana_yemekler": [
+      "BARBUNYA PİLAKİ"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [],
+    "kalori": "1290 kcal"
+  },
+  "2026-11-23": {
+    "tarih": "23.11.2026 Pazartesi",
+    "gun": "Pazartesi",
+    "corbalar": [
+      "EZOGELİN ÇORBASI"
+    ],
+    "ana_yemekler": [
+      "P. ÜSTÜ TAVUK DÖNER"
     ],
     "yan_yemekler": [],
     "salatalar": [
@@ -336,10 +406,10 @@
       "AYRAN"
     ],
     "tatlilar": [],
-    "kalori": "1350 kcal"
+    "kalori": "1360 kcal"
   },
-  "2026-10-20": {
-    "tarih": "20.10.2026 Salı",
+  "2026-11-24": {
+    "tarih": "24.11.2026 Salı",
     "gun": "Salı",
     "corbalar": [],
     "ana_yemekler": [
@@ -356,14 +426,14 @@
     ],
     "kalori": "1450 kcal"
   },
-  "2026-10-21": {
-    "tarih": "21.10.2026 Çarşamba",
+  "2026-11-25": {
+    "tarih": "25.11.2026 Çarşamba",
     "gun": "Çarşamba",
     "corbalar": [
       "KR. SEBZE ÇORBA"
     ],
     "ana_yemekler": [
-      "PÜR. TAS KEBABI"
+      "PÜR. ET SOTE"
     ],
     "yan_yemekler": [
       "TER. PİRİNÇ PİLAVI"
@@ -374,8 +444,8 @@
     "tatlilar": [],
     "kalori": "1420 kcal"
   },
-  "2026-10-22": {
-    "tarih": "22.10.2026 Perşembe",
+  "2026-11-26": {
+    "tarih": "26.11.2026 Perşembe",
     "gun": "Perşembe",
     "corbalar": [],
     "ana_yemekler": [
@@ -388,30 +458,30 @@
       "YOĞURT"
     ],
     "tatlilar": [
-      "CEV. BAKLAVA"
+      "CEVİZLİ BROWNİE"
     ],
     "kalori": "1400 kcal"
   },
-  "2026-10-23": {
-    "tarih": "23.10.2026 Cuma",
+  "2026-11-27": {
+    "tarih": "27.11.2026 Cuma",
     "gun": "Cuma",
     "corbalar": [
-      "EZOGELİN ÇORBASI"
+      "MERCİMEK ÇORBASI"
     ],
     "ana_yemekler": [
-      "PİLİÇ FAJİTA"
+      "BALIK TAVA"
     ],
-    "yan_yemekler": [
-      "FES. SOS. MAKARNA"
-    ],
+    "yan_yemekler": [],
     "salatalar": [
       "MEVSİM SALATA"
     ],
-    "tatlilar": [],
-    "kalori": "1390 kcal"
+    "tatlilar": [
+      "TAHİN HELVA"
+    ],
+    "kalori": "1350 kcal"
   },
-  "2026-10-24": {
-    "tarih": "24.10.2026 Cumartesi",
+  "2026-11-28": {
+    "tarih": "28.11.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
       "KR. MANTAR ÇORBA"
@@ -428,12 +498,12 @@
     "tatlilar": [],
     "kalori": "1420 kcal"
   },
-  "2026-10-25": {
-    "tarih": "25.10.2026 Pazar",
+  "2026-11-29": {
+    "tarih": "29.11.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [],
     "ana_yemekler": [
-      "ETLİ NOHUT"
+      "Z.Y. KURU FASULYE"
     ],
     "yan_yemekler": [
       "BULGUR PİLAVI"
@@ -445,70 +515,12 @@
     "tatlilar": [],
     "kalori": "1380 kcal"
   },
-  "2026-10-26": {
-    "tarih": "26.10.2026 Pazartesi",
+  "2026-11-30": {
+    "tarih": "30.11.2026 Pazartesi",
     "gun": "Pazartesi",
-    "corbalar": [
-      "DÜĞÜN ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "YOĞ. ISPANAK"
-    ],
-    "yan_yemekler": [
-      "PATATESLİ BÖREK"
-    ],
-    "salatalar": [],
-    "tatlilar": [
-      "SUPANGLE"
-    ],
-    "kalori": "1360 kcal"
-  },
-  "2026-10-27": {
-    "tarih": "27.10.2026 Salı",
-    "gun": "Salı",
-    "corbalar": [
-      "MERCİMEK ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "KIR KEBABI"
-    ],
-    "yan_yemekler": [
-      "TER. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [],
-    "tatlilar": [
-      "MEYVE"
-    ],
-    "kalori": "1580 kcal"
-  },
-  "2026-10-28": {
-    "tarih": "28.10.2026 Çarşamba",
-    "gun": "Çarşamba",
-    "corbalar": [],
-    "ana_yemekler": [],
-    "yan_yemekler": [],
-    "salatalar": [],
-    "tatlilar": [],
-    "kalori": "",
-    "not": "RESMİ TATİL"
-  },
-  "2026-10-29": {
-    "tarih": "29.10.2026 Perşembe",
-    "gun": "Perşembe",
-    "corbalar": [],
-    "ana_yemekler": [],
-    "yan_yemekler": [],
-    "salatalar": [],
-    "tatlilar": [],
-    "kalori": "",
-    "not": "RESMİ TATİL"
-  },
-  "2026-10-30": {
-    "tarih": "30.10.2026 Cuma",
-    "gun": "Cuma",
     "corbalar": [],
     "ana_yemekler": [
-      "ETLİ BEZELYE"
+      "HAVUÇLU BEZELYE"
     ],
     "yan_yemekler": [
       "ŞEH. PİRİNÇ PİLAVI"
@@ -517,26 +529,8 @@
       "YOĞURT"
     ],
     "tatlilar": [
-      "CEV. BASMA KADAYIF"
+      "CEV. BAKLAVA"
     ],
-    "kalori": "1450 kcal"
-  },
-  "2026-10-31": {
-    "tarih": "31.10.2026 Cumartesi",
-    "gun": "Cumartesi",
-    "corbalar": [
-      "EZOGELİN ÇORBASI"
-    ],
-    "ana_yemekler": [
-      "DALYAN KÖFTE"
-    ],
-    "yan_yemekler": [
-      "PEYNİRLİ MAKARNA"
-    ],
-    "salatalar": [
-      "AYRAN"
-    ],
-    "tatlilar": [],
-    "kalori": "1390 kcal"
+    "kalori": "1350 kcal"
   }
 }
