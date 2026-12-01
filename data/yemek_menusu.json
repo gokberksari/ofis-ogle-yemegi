@@ -1,41 +1,6 @@
 {
-  "2026-11-01": {
-    "tarih": "01.11.2026 Pazar",
-    "gun": "Pazar",
-    "corbalar": [
-      "KR. DOMATES ÇORBA"
-    ],
-    "ana_yemekler": [
-      "ETLİ MANTI"
-    ],
-    "yan_yemekler": [],
-    "salatalar": [
-      "ŞAKŞUKA"
-    ],
-    "tatlilar": [
-      "SUPANGLE"
-    ],
-    "kalori": "1350 kcal"
-  },
-  "2026-11-02": {
-    "tarih": "02.11.2026 Pazartesi",
-    "gun": "Pazartesi",
-    "corbalar": [],
-    "ana_yemekler": [
-      "ETLİ NOHUT"
-    ],
-    "yan_yemekler": [
-      "ŞEH. PİRİNÇ PİLAVI"
-    ],
-    "salatalar": [
-      "YOĞURT",
-      "KARIŞIK TURŞU"
-    ],
-    "tatlilar": [],
-    "kalori": "1250 kcal"
-  },
-  "2026-11-03": {
-    "tarih": "03.11.2026 Salı",
+  "2026-12-01": {
+    "tarih": "01.12.2026 Salı",
     "gun": "Salı",
     "corbalar": [
       "MERCİMEK ÇORBASI"
@@ -48,12 +13,12 @@
     ],
     "salatalar": [],
     "tatlilar": [
-      "KAZANDİBİ"
+      "MEYVE"
     ],
-    "kalori": "1550 kcal"
+    "kalori": "1500 kcal"
   },
-  "2026-11-04": {
-    "tarih": "04.11.2026 Çarşamba",
+  "2026-12-02": {
+    "tarih": "02.12.2026 Çarşamba",
     "gun": "Çarşamba",
     "corbalar": [
       "KR.SEBZE ÇORBASI"
@@ -69,8 +34,8 @@
     "tatlilar": [],
     "kalori": "1370 kcal"
   },
-  "2026-11-05": {
-    "tarih": "05.11.2026 Perşembe",
+  "2026-12-03": {
+    "tarih": "03.12.2026 Perşembe",
     "gun": "Perşembe",
     "corbalar": [
       "EZOGELİN ÇORBASI"
@@ -87,8 +52,8 @@
     "tatlilar": [],
     "kalori": "1390 kcal"
   },
-  "2026-11-06": {
-    "tarih": "06.11.2026 Cuma",
+  "2026-12-04": {
+    "tarih": "04.12.2026 Cuma",
     "gun": "Cuma",
     "corbalar": [
       "MAHLUTA ÇORBASI"
@@ -101,12 +66,12 @@
     ],
     "salatalar": [],
     "tatlilar": [
-      "ŞAMBALİ"
+      "LOR TATLISI"
     ],
     "kalori": "1360 kcal"
   },
-  "2026-11-07": {
-    "tarih": "07.11.2026 Cumartesi",
+  "2026-12-05": {
+    "tarih": "05.12.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
       "KR. DOMATES ÇORBASI"
@@ -123,8 +88,8 @@
     "tatlilar": [],
     "kalori": "1358 kcal"
   },
-  "2026-11-08": {
-    "tarih": "08.11.2026 Pazar",
+  "2026-12-06": {
+    "tarih": "06.12.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [
       "KR. MANTAR ÇORBA"
@@ -141,11 +106,11 @@
     "tatlilar": [],
     "kalori": "1290 kcal"
   },
-  "2026-11-09": {
-    "tarih": "09.11.2026 Pazartesi",
+  "2026-12-07": {
+    "tarih": "07.12.2026 Pazartesi",
     "gun": "Pazartesi",
     "corbalar": [
-      "EZOGELİN ÇORBASI"
+      "BROKOLİ ÇORBASI"
     ],
     "ana_yemekler": [
       "P.ÜSTÜ ET DÖNER"
@@ -158,8 +123,8 @@
     "tatlilar": [],
     "kalori": "1350 kcal"
   },
-  "2026-11-10": {
-    "tarih": "10.11.2026 Salı",
+  "2026-12-08": {
+    "tarih": "08.12.2026 Salı",
     "gun": "Salı",
     "corbalar": [],
     "ana_yemekler": [
@@ -176,11 +141,11 @@
     ],
     "kalori": "1380 kcal"
   },
-  "2026-11-11": {
-    "tarih": "11.11.2026 Çarşamba",
+  "2026-12-09": {
+    "tarih": "09.12.2026 Çarşamba",
     "gun": "Çarşamba",
     "corbalar": [
-      "YAYLA ÇORBASI"
+      "KR.SEBZE ÇORBASI"
     ],
     "ana_yemekler": [
       "FIR. GAR. PİLİÇ BAGET"
@@ -194,8 +159,8 @@
     ],
     "kalori": "1490 kcal"
   },
-  "2026-11-12": {
-    "tarih": "12.11.2026 Perşembe",
+  "2026-12-10": {
+    "tarih": "10.12.2026 Perşembe",
     "gun": "Perşembe",
     "corbalar": [],
     "ana_yemekler": [
@@ -212,8 +177,8 @@
     ],
     "kalori": "1250 kcal"
   },
-  "2026-11-13": {
-    "tarih": "13.11.2026 Cuma",
+  "2026-12-11": {
+    "tarih": "11.12.2026 Cuma",
     "gun": "Cuma",
     "corbalar": [
       "KR. DOMATES ÇORBASI"
@@ -226,12 +191,12 @@
       "BÖRÜLCE PİYAZI"
     ],
     "tatlilar": [
-      "MAGNOLYA"
+      "MUZLU MAGNOLYA"
     ],
     "kalori": "1350 kcal"
   },
-  "2026-11-14": {
-    "tarih": "14.11.2026 Cumartesi",
+  "2026-12-12": {
+    "tarih": "12.12.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
       "TARHANA ÇORBASI"
@@ -248,8 +213,8 @@
     "tatlilar": [],
     "kalori": "1280 kcal"
   },
-  "2026-11-15": {
-    "tarih": "15.11.2026 Pazar",
+  "2026-12-13": {
+    "tarih": "13.12.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [
       "ŞAFAK ÇORBA"
@@ -266,8 +231,8 @@
     "tatlilar": [],
     "kalori": "1390 kcal"
   },
-  "2026-11-16": {
-    "tarih": "16.11.2026 Pazartesi",
+  "2026-12-14": {
+    "tarih": "14.12.2026 Pazartesi",
     "gun": "Pazartesi",
     "corbalar": [],
     "ana_yemekler": [
@@ -284,14 +249,14 @@
     ],
     "kalori": "1350 kcal"
   },
-  "2026-11-17": {
-    "tarih": "17.11.2026 Salı",
+  "2026-12-15": {
+    "tarih": "15.12.2026 Salı",
     "gun": "Salı",
     "corbalar": [
       "YOĞURT ÇORBASI"
     ],
     "ana_yemekler": [
-      "PÜR. TAS KEBABI"
+      "PATLICAN KEBABI"
     ],
     "yan_yemekler": [
       "KEKLİK PİLAVI"
@@ -302,8 +267,8 @@
     ],
     "kalori": "1420 kcal"
   },
-  "2026-11-18": {
-    "tarih": "18.11.2026 Çarşamba",
+  "2026-12-16": {
+    "tarih": "16.12.2026 Çarşamba",
     "gun": "Çarşamba",
     "corbalar": [
       "EZOGELİN ÇORBASI"
@@ -320,8 +285,8 @@
     "tatlilar": [],
     "kalori": "1390 kcal"
   },
-  "2026-11-19": {
-    "tarih": "19.11.2026 Perşembe",
+  "2026-12-17": {
+    "tarih": "17.12.2026 Perşembe",
     "gun": "Perşembe",
     "corbalar": [
       "MERCİMEK ÇORBASI"
@@ -338,8 +303,8 @@
     ],
     "kalori": "1490 kcal"
   },
-  "2026-11-20": {
-    "tarih": "20.11.2026 Cuma",
+  "2026-12-18": {
+    "tarih": "18.12.2026 Cuma",
     "gun": "Cuma",
     "corbalar": [],
     "ana_yemekler": [
@@ -355,11 +320,11 @@
     "tatlilar": [],
     "kalori": "1250 kcal"
   },
-  "2026-11-21": {
-    "tarih": "21.11.2026 Cumartesi",
+  "2026-12-19": {
+    "tarih": "19.12.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
-      "TARHANA ÇORBASI"
+      "KR. DOMATES ÇORBASI"
     ],
     "ana_yemekler": [
       "GAR. KAR. PİZZA"
@@ -373,8 +338,8 @@
     "tatlilar": [],
     "kalori": "1358 kcal"
   },
-  "2026-11-22": {
-    "tarih": "22.11.2026 Pazar",
+  "2026-12-20": {
+    "tarih": "20.12.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [
       "KR. SEBZE ÇORBA"
@@ -391,8 +356,8 @@
     "tatlilar": [],
     "kalori": "1290 kcal"
   },
-  "2026-11-23": {
-    "tarih": "23.11.2026 Pazartesi",
+  "2026-12-21": {
+    "tarih": "21.12.2026 Pazartesi",
     "gun": "Pazartesi",
     "corbalar": [
       "EZOGELİN ÇORBASI"
@@ -408,26 +373,26 @@
     "tatlilar": [],
     "kalori": "1360 kcal"
   },
-  "2026-11-24": {
-    "tarih": "24.11.2026 Salı",
+  "2026-12-22": {
+    "tarih": "22.12.2026 Salı",
     "gun": "Salı",
     "corbalar": [],
     "ana_yemekler": [
-      "KIY. Y. MERCİMEK"
+      "ETLİ KURU FASULYE"
     ],
     "yan_yemekler": [
-      "PEYNİRLİ ERİŞTE"
+      "SEB. BULGUR PİLAVI"
     ],
     "salatalar": [
       "YOĞURT"
     ],
     "tatlilar": [
-      "ŞÖBİYET"
+      "MEYVE"
     ],
     "kalori": "1450 kcal"
   },
-  "2026-11-25": {
-    "tarih": "25.11.2026 Çarşamba",
+  "2026-12-23": {
+    "tarih": "23.12.2026 Çarşamba",
     "gun": "Çarşamba",
     "corbalar": [
       "KR. SEBZE ÇORBA"
@@ -438,14 +403,14 @@
     "yan_yemekler": [
       "TER. PİRİNÇ PİLAVI"
     ],
-    "salatalar": [
-      "KURU CACIK"
+    "salatalar": [],
+    "tatlilar": [
+      "PEMBE SULTAN"
     ],
-    "tatlilar": [],
     "kalori": "1420 kcal"
   },
-  "2026-11-26": {
-    "tarih": "26.11.2026 Perşembe",
+  "2026-12-24": {
+    "tarih": "24.12.2026 Perşembe",
     "gun": "Perşembe",
     "corbalar": [],
     "ana_yemekler": [
@@ -462,8 +427,8 @@
     ],
     "kalori": "1400 kcal"
   },
-  "2026-11-27": {
-    "tarih": "27.11.2026 Cuma",
+  "2026-12-25": {
+    "tarih": "25.12.2026 Cuma",
     "gun": "Cuma",
     "corbalar": [
       "MERCİMEK ÇORBASI"
@@ -473,15 +438,15 @@
     ],
     "yan_yemekler": [],
     "salatalar": [
-      "MEVSİM SALATA"
+      "YEŞİL SALATA"
     ],
     "tatlilar": [
       "TAHİN HELVA"
     ],
     "kalori": "1350 kcal"
   },
-  "2026-11-28": {
-    "tarih": "28.11.2026 Cumartesi",
+  "2026-12-26": {
+    "tarih": "26.12.2026 Cumartesi",
     "gun": "Cumartesi",
     "corbalar": [
       "KR. MANTAR ÇORBA"
@@ -498,8 +463,8 @@
     "tatlilar": [],
     "kalori": "1420 kcal"
   },
-  "2026-11-29": {
-    "tarih": "29.11.2026 Pazar",
+  "2026-12-27": {
+    "tarih": "27.12.2026 Pazar",
     "gun": "Pazar",
     "corbalar": [],
     "ana_yemekler": [
@@ -515,12 +480,12 @@
     "tatlilar": [],
     "kalori": "1380 kcal"
   },
-  "2026-11-30": {
-    "tarih": "30.11.2026 Pazartesi",
+  "2026-12-28": {
+    "tarih": "28.12.2026 Pazartesi",
     "gun": "Pazartesi",
     "corbalar": [],
     "ana_yemekler": [
-      "HAVUÇLU BEZELYE"
+      "KIY. BEZELYE"
     ],
     "yan_yemekler": [
       "ŞEH. PİRİNÇ PİLAVI"
@@ -529,8 +494,62 @@
       "YOĞURT"
     ],
     "tatlilar": [
-      "CEV. BAKLAVA"
+      "CEV. KADAYIF"
     ],
     "kalori": "1350 kcal"
+  },
+  "2026-12-29": {
+    "tarih": "29.12.2026 Salı",
+    "gun": "Salı",
+    "corbalar": [],
+    "ana_yemekler": [
+      "TERBİYELİ KÖFTE"
+    ],
+    "yan_yemekler": [
+      "PEYNİRLİ BÖREK"
+    ],
+    "salatalar": [
+      "MEVSİM SALATA"
+    ],
+    "tatlilar": [
+      "MEYVE"
+    ],
+    "kalori": "1450 kcal"
+  },
+  "2026-12-30": {
+    "tarih": "30.12.2026 Çarşamba",
+    "gun": "Çarşamba",
+    "corbalar": [
+      "MAHLUTA ÇORBA"
+    ],
+    "ana_yemekler": [
+      "KIY. KARNABAHAR"
+    ],
+    "yan_yemekler": [
+      "NAP. SOS.MAKARNA"
+    ],
+    "salatalar": [
+      "YOĞURT"
+    ],
+    "tatlilar": [],
+    "kalori": "1390 kcal"
+  },
+  "2026-12-31": {
+    "tarih": "31.12.2026 Perşembe",
+    "gun": "Perşembe",
+    "corbalar": [
+      "MERCİMEK ÇORBA"
+    ],
+    "ana_yemekler": [
+      "MAN. SOS. PİLİÇ BONFİLE"
+    ],
+    "yan_yemekler": [
+      "TER. PİRİNÇ PİLAVI"
+    ],
+    "salatalar": [],
+    "tatlilar": [
+      "YILBAŞI PASTASI"
+    ],
+    "kalori": "1450 kcal"
   }
 }
