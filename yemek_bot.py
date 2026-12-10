@@ -2,7 +2,7 @@ import requests
 import json
 import os
 from datetime import datetime
-from typing import Dict, Optional
+from typing import Dict, List, Optional
 from zoneinfo import ZoneInfo
 
 class OfisYemekBot:
@@ -19,144 +19,104 @@ class OfisYemekBot:
             
         print(f"🍽️ Ofis Yemek Bot başlatıldı - {self.today.strftime('%d.%m.%Y %A')}")
         
-    def load_menu_data(self) -> Dict:
-        """JSON'dan yemek menüsü verilerini yükle"""
+    def load_json(self, json_files: List[str], ad: str) -> Dict:
+        """Tarih anahtarlı menü JSON'unu yükle (ilk bulunan dosya)"""
         try:
-            json_files = [
-                'data/yemek_menusu.json',
-                'yemek_menusu.json'
-            ]
-            
             for json_file in json_files:
                 if os.path.exists(json_file):
-                    print(f"📂 Menü dosyası bulundu: {json_file}")
+                    print(f"📂 {ad} dosyası bulundu: {json_file}")
                     with open(json_file, 'r', encoding='utf-8') as f:
                         return json.load(f)
-            
-            print("❌ Yemek menüsü JSON dosyası bulunamadı!")
+
+            print(f"❌ {ad} JSON dosyası bulunamadı!")
             return {}
-                
+
         except Exception as e:
-            print(f"❌ Menü yükleme hatası: {e}")
+            print(f"❌ {ad} yükleme hatası: {e}")
             return {}
-    
-    def get_today_menu(self) -> Optional[Dict]:
-        """Bugünün menüsünü al"""
-        menu_data = self.load_menu_data()
+
+    def load_menu_data(self) -> Dict:
+        """Normal yemek menüsünü yükle"""
+        return self.load_json(['data/yemek_menusu.json', 'yemek_menusu.json'], "Yemek menüsü")
+
+    def load_salata_data(self) -> Dict:
+        """Salata menüsünü yükle"""
+        return self.load_json(['data/salata_menusu.json', 'salata_menusu.json'], "Salata menüsü")
+
+    def find_for_today(self, data: Dict, ad: str) -> Optional[Dict]:
+        """Verilen menü verisinde bugünün kaydını bul"""
         today_key = self.today.strftime('%Y-%m-%d')
-        
-        print(f"🔍 Aranan tarih: {today_key}")
-        print(f"📋 Mevcut menü tarihleri: {len(menu_data)} gün")
-        
-        if today_key in menu_data:
-            menu = menu_data[today_key]
-            print(f"✅ {today_key} için menü bulundu!")
-            return menu
-        
-        # Hafta sonu kontrolü - Sessiz geç
-        if self.today.weekday() >= 5:  # Cumartesi=5, Pazar=6
-            print("📅 Hafta sonu - mesaj gönderilmiyor")
-            return None
-        
-        print(f"❌ {today_key} için menü bulunamadı - mesaj gönderilmiyor")
+        print(f"🔍 {ad}: {today_key} aranıyor ({len(data)} gün mevcut)")
+
+        if today_key in data:
+            print(f"✅ {ad}: {today_key} için kayıt bulundu!")
+            return data[today_key]
+
+        print(f"ℹ️ {ad}: {today_key} için kayıt yok")
         return None
-    
-    def send_slack_notification(self, menu: Dict) -> bool:
-        """Slack'e menü gönder"""
-        if not self.slack_webhook:
-            print("❌ Slack webhook URL bulunamadı!")
-            return False
-        
-        # Özel durum kontrolü (resmi tatil) - Sadece pass, mesaj gönderme
-        if menu.get('ozel_durum'):
-            print(f"ℹ️ Özel durum tespit edildi: {menu.get('ozel_durum')} - Mesaj gönderilmiyor")
-            return True
-        
-        # Normal menü mesajı
+
+    def get_today_menu(self) -> Optional[Dict]:
+        """Bugünün normal menüsünü al"""
+        return self.find_for_today(self.load_menu_data(), "Yemek menüsü")
+
+    def get_today_salata(self) -> Optional[Dict]:
+        """Bugünün salata menüsünü al"""
+        return self.find_for_today(self.load_salata_data(), "Salata menüsü")
+
+    @staticmethod
+    def liste_section(baslik: str, items: Optional[List[str]]) -> Optional[Dict]:
+        """'• madde' listesi içeren bir Slack section bloğu (boşsa None)"""
+        items = [i for i in (items or []) if i]
+        if not items:
+            return None
+        text = '\n'.join(f"• {i}" for i in items)
+        return {"type": "section", "text": {"type": "mrkdwn", "text": f"{baslik}\n{text}"}}
+
+    def build_blocks(self, menu: Optional[Dict], salata: Optional[Dict]) -> List[Dict]:
+        """Normal menü ve salata menüsünden tek bir Slack mesajı oluştur"""
+        tarih = (menu or salata)['tarih']
         blocks = [
             {
                 "type": "header",
                 "text": {
                     "type": "plain_text",
-                    "text": f"🍽️ {menu['tarih']} - Bugünün Menüsü",
+                    "text": f"🍽️ {tarih} - Bugünün Menüsü",
                     "emoji": True
                 }
             },
-            {
-                "type": "divider"
-            }
+            {"type": "divider"}
         ]
-        
-        # Çorbalar
-        if menu.get('corbalar') and any(menu['corbalar']):
-            corbalar_text = '\n'.join([f"• {c}" for c in menu['corbalar'] if c])
-            blocks.append({
-                "type": "section",
-                "text": {
-                    "type": "mrkdwn",
-                    "text": f"🥣 *Çorbalar:*\n{corbalar_text}"
-                }
-            })
-        
-        # Ana yemekler
-        if menu.get('ana_yemekler') and any(menu['ana_yemekler']):
-            ana_yemekler_text = '\n'.join([f"• {a}" for a in menu['ana_yemekler'] if a])
-            blocks.append({
-                "type": "section",
-                "text": {
-                    "type": "mrkdwn",
-                    "text": f"🍖 *Ana Yemekler:*\n{ana_yemekler_text}"
-                }
-            })
-        
-        # Yan yemekler
-        if menu.get('yan_yemekler') and any(menu['yan_yemekler']):
-            yan_yemekler_text = '\n'.join([f"• {y}" for y in menu['yan_yemekler'] if y])
-            blocks.append({
-                "type": "section",
-                "text": {
-                    "type": "mrkdwn",
-                    "text": f"🥬 *Yan Yemekler:*\n{yan_yemekler_text}"
-                }
-            })
-        
-        # Salatalar
-        if menu.get('salatalar') and any(menu['salatalar']):
-            salatalar_text = '\n'.join([f"• {s}" for s in menu['salatalar'] if s])
-            blocks.append({
-                "type": "section", 
-                "text": {
-                    "type": "mrkdwn",
-                    "text": f"🥗 *Salatalar:*\n{salatalar_text}"
-                }
-            })
-        
-        # Tatlılar
-        if menu.get('tatlilar') and any(menu['tatlilar']):
-            tatlilar_text = '\n'.join([f"• {t}" for t in menu['tatlilar'] if t])
-            blocks.append({
-                "type": "section",
-                "text": {
-                    "type": "mrkdwn", 
-                    "text": f"🍰 *Tatlılar:*\n{tatlilar_text}"
-                }
-            })
-        
-        # Kalori bilgisi
-        if menu.get('kalori'):
-            blocks.append({
-                "type": "section",
-                "text": {
-                    "type": "mrkdwn",
-                    "text": f"⚡ *Kalori:* {menu['kalori']}"
-                }
-            })
-        
+
+        # 1) Normal menü
+        if menu:
+            normal = [
+                self.liste_section("🥣 *Çorbalar:*", menu.get('corbalar')),
+                self.liste_section("🍖 *Ana Yemekler:*", menu.get('ana_yemekler')),
+                self.liste_section("🥬 *Yan Yemekler:*", menu.get('yan_yemekler')),
+                self.liste_section("🥗 *Salatalar:*", menu.get('salatalar')),
+                self.liste_section("🍰 *Tatlılar:*", menu.get('tatlilar')),
+            ]
+            if menu.get('kalori'):
+                normal.append({"type": "section", "text": {"type": "mrkdwn", "text": f"⚡ *Kalori:* {menu['kalori']}"}})
+            normal = [b for b in normal if b]
+            if normal:
+                blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": "🍛 *NORMAL MENÜ*"}})
+                blocks.extend(normal)
+
+        # 2) Salata menüsü
+        if salata:
+            items = (salata.get('corbalar') or []) + (salata.get('salatalar') or []) + (salata.get('yanlar') or [])
+            sec = self.liste_section("🥙 *SALATA MENÜSÜ*", items)
+            if sec:
+                if salata.get('kalori'):
+                    sec['text']['text'] += f"\n⚡ *Kalori:* {salata['kalori']}"
+                if len(blocks) > 2:
+                    blocks.append({"type": "divider"})
+                blocks.append(sec)
+
         # Footer
         blocks.extend([
-            {
-                "type": "divider"
-            },
+            {"type": "divider"},
             {
                 "type": "context",
                 "elements": [
@@ -167,7 +127,21 @@ class OfisYemekBot:
                 ]
             }
         ])
-        
+        return blocks
+
+    def send_slack_notification(self, menu: Optional[Dict], salata: Optional[Dict] = None) -> bool:
+        """Slack'e normal menü + salata menüsünü tek mesajda gönder"""
+        if not self.slack_webhook:
+            print("❌ Slack webhook URL bulunamadı!")
+            return False
+
+        # Özel durum kontrolü (resmi tatil) - Sadece pass, mesaj gönderme
+        if menu and menu.get('ozel_durum'):
+            print(f"ℹ️ Özel durum tespit edildi: {menu.get('ozel_durum')} - Mesaj gönderilmiyor")
+            return True
+
+        blocks = self.build_blocks(menu, salata)
+
         payload = {
             "channel": self.slack_channel,
             "username": "Somer",
@@ -199,9 +173,10 @@ class OfisYemekBot:
             print(f"🔍 {self.today.strftime('%d.%m.%Y %A')} için menü aranıyor...")
             
             menu = self.get_today_menu()
-            
-            if menu:
-                success = self.send_slack_notification(menu)
+            salata = self.get_today_salata()
+
+            if menu or salata:
+                success = self.send_slack_notification(menu, salata)
                 if success:
                     print("✅ Yemek bot'u başarıyla çalıştı!")
                     return 0
@@ -212,7 +187,7 @@ class OfisYemekBot:
                 # Menü yoksa sessizce geç (hafta sonu, tatil, vs.)
                 print("ℹ️ Menü bulunamadı - mesaj gönderilmiyor")
                 return 0
-                
+
         except Exception as e:
             print(f"❌ Bot hatası: {e}")
             return 1
